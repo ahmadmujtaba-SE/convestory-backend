@@ -1,13 +1,12 @@
+import 'dotenv/config';
+
 import express from 'express';
 import bodyParser from 'body-parser';
 import mongoose from 'mongoose';
 import cors from 'cors';
-import dotenv from 'dotenv';
-import morgan from 'morgan';
 import routes from './routes/index.js';
 
 const app = express();
-dotenv.config();
 
 app.use(cors());
 app.use(bodyParser.json({ limit: '30mb', extended: true }));
